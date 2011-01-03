@@ -1,0 +1,1 @@
+Welcome to the jquery-toastmessage-plugin wiki!
