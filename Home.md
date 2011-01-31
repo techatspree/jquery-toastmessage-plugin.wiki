@@ -73,14 +73,18 @@ Sometime the predefined settings are not the good ones. You can alter the config
 
 These are the provided configuration properties with its default values:
 
-    inEffectDuration: 	600,				// in effect duration in miliseconds
-    stayTime: 			3000,				// time in miliseconds before the item has to disappear
-    text: 				'',					// content of the item
-    sticky: 			false,				// should the toast item sticky or not?
-    type: 				'notice', 			// notice, warning, error, success
-    position:           'center',           // top-right, center, middle-bottom ... Position of the toast container holding different toast. Position can be set only once at the very first call, changing the position after the first call does nothing
-    closeText:          '',                 // text which will be shown as close button, set to '' when you want to introduce an image via css
-    close:              null                // callback function when the toastmessage is closed
+    inEffectDuration:  600,   // in effect duration in miliseconds
+    stayTime:         3000,   // time in miliseconds before the item has to disappear
+    text:               '',   // content of the item
+    sticky:          false,   // should the toast item sticky or not?
+    type:         'notice',   // notice, warning, error, success
+    position:     'center',   // top-right, center, middle-bottom ...
+                              // Position of the toast container holding different toast.
+                              // Position can be set only once at the very first call,
+                              // changing the position after the first call does nothing
+    closeText:         '',    // text which will be shown as close button,
+                              // set to '' when you want to introduce an image via css
+    close:            null    // callback function when the toastmessage is closed
 
 Besides global configuration for all of your toasts. There is also a more general toast method provided where you can
 modify the special toast on your hand.
