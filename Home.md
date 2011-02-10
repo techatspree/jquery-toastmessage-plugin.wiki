@@ -78,7 +78,7 @@ These are the provided configuration properties with its default values:
     text:               '',   // content of the item
     sticky:          false,   // should the toast item sticky or not?
     type:         'notice',   // notice, warning, error, success
-    position:     'center',   // top-right, center, middle-bottom ...
+    position:     'top-right',   // top-left, top-center, top-right, middle-left, middle-center, middle-right
                               // Position of the toast container holding different toast.
                               // Position can be set only once at the very first call,
                               // changing the position after the first call does nothing
