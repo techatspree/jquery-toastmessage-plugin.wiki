@@ -19,7 +19,7 @@ The plugin is packaged inside a Jar file (Java Archive). So just download the ja
 	META-INF/LICENSE        
 	META-INF/NOTICE
 	
-You can also directly grab the files from the latest TAG from github [https://github.com/akquinet/jquery-toastmessage-plugin/tree/jquery-toastmessage-plugin-0.2.0](https://github.com/akquinet/jquery-toastmessage-plugin/tree/jquery-toastmessage-plugin-0.2.0]).
+You can also directly grab the files from the latest TAG from github [https://github.com/akquinet/jquery-toastmessage-plugin/tree/jquery-toastmessage-plugin-0.2.0](https://github.com/akquinet/jquery-toastmessage-plugin/tree/jquery-toastmessage-plugin-0.2.0).
 
 To get the plugin to work, you need the plugin javascript file, the css file and a couple of images.
 	
