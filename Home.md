@@ -62,7 +62,7 @@ Configuration of your toasts
 Sometime the predefined settings are not the good ones. You can alter the configuration to your special use case.
 
     // user configuration of all toastmessages to come:
-    $().toastmessage({
+    $().toastmessage('showToast', {
         text     : 'Hello World',
         sticky   : true,
         position : 'top-right',
